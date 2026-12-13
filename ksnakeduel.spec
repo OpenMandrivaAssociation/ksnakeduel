@@ -20,6 +20,7 @@ Provides:	ksnake = %{EVRD}
 Obsoletes:	ktron
 BuildRequires:	cmake ninja cmake(ECM)
 BuildRequires:	cmake(KF6Completion) cmake(KF6Config) cmake(KF6ConfigWidgets) cmake(KF6CoreAddons) cmake(KF6Crash) cmake(KF6DBusAddons) cmake(KF6GuiAddons) cmake(KF6I18n) cmake(KDEGames6) cmake(KF6WidgetsAddons) cmake(KF6XmlGui) cmake(Qt6Core) cmake(Qt6Gui) cmake(Qt6Svg) cmake(Qt6Widgets) cmake(KF6DocTools)
+BuildRequires:	cmake(KF6IconThemes)
 
 %rename plasma6-ksnakeduel
 
